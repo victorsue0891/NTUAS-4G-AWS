@@ -1,0 +1,26 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "modem.c"
+        "weather.c"
+        "sdcard.c"
+        "rtc_ds3231.c"
+        "upload.c"
+        "health.c"
+        "led.c"
+    INCLUDE_DIRS
+        "."
+        "${CMAKE_CURRENT_SOURCE_DIR}/../include"
+    REQUIRES
+        driver
+        esp_timer
+        esp_event
+        fatfs
+        sdmmc
+        vfs
+        json
+        esp_system
+        spi_flash
+    PRIV_REQUIRES
+        esp_ringbuf
+)

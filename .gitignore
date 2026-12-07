@@ -1,0 +1,31 @@
+# Build output
+build/
+sdkconfig
+sdkconfig.old
+
+# IDE
+.vscode/
+.idea/
+
+# Config with secrets
+include/config.h
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ESP-IDF managed components
+managed_components/
+
+# PlatformIO (if applicable)
+.pio/
+
+# Runtime logs and collected observations
+*.log
+_log/
+gmx551_data.csv
+__pycache__/
+*.pyc
+
+# Historical project copies and archives
+/refer/
